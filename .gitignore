@@ -1,0 +1,9 @@
+# Ignore raw datasets
+data/raw/
+FY2023_097_Contracts_Full_20260106/
+
+# Ignore large CSV files
+*.csv
+
+# Jupyter
+.ipynb_checkpoints/
